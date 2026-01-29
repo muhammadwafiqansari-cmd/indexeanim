@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ranim 🎉</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Header -->
+<div class="header">
+  <h1>🎉 Happy Birthday Ranim 🎉</h1>
+  <button onclick="toggleMusic()">🔊 Play / Pause Music</button>
+</div>
+
+<!-- Floating hearts and confetti -->
+<div id="effects"></div>
+
+<!-- Photo Gallery -->
+<section class="memories">
+  <h2>Our Memories</h2>
+  <div class="gallery">
+    <img src="images/pic1.jpg" alt="Memory 1">
+    <img src="images/pic2.jpg" alt="Memory 2">
+    <img src="images/pic3.jpg" alt="Memory 3">
+    <img src="images/pic4.jpg" alt="Memory 4">
+    <img src="images/pic5.jpg" alt="Memory 5">
+  </div>
+</section>
+
+<!-- Mini Games -->
+<section class="games">
+  <h2>Fun Mini Games</h2>
+  <div class="game-cards">
+    <div class="game-card" onclick="memoryGame()">Memory Match 🧠</div>
+    <div class="game-card" onclick="balloonGame()">Balloon Pop 🎈</div>
+    <div class="game-card" onclick="clickHeartGame()">Click the Heart ❤️</div>
+  </div>
+  <div id="game-container"></div>
+</section>
+
+<!-- Love Letter -->
+<section class="wishes">
+  <h2>❤️ To My Beloved Ranim ❤️</h2>
+  <div class="letter" id="letter"></div>
+  <button onclick="startTypingLetter()" class="letter-btn">Open My Letter 💌</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
